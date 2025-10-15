@@ -1,0 +1,7 @@
+com\sayan\hotelmanagement\repository\RoomRepository.class
+com\sayan\hotelmanagement\entity\Room.class
+com\sayan\hotelmanagement\controller\HotelController.class
+com\sayan\hotelmanagement\entity\Hotel.class
+com\sayan\hotelmanagement\repository\HotelRepository.class
+com\sayan\hotelmanagement\HotelManagementServiceApplication.class
+com\sayan\hotelmanagement\service\HotelService.class
